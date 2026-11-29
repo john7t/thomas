@@ -1,7 +1,7 @@
 {
   "members": [
     {"uid":"Ua747221d45e4789cfbf94c08bbbe5228","name":"系統管理者","roles":[],"admin":"owner","sysadmin":true},
-    {"uid":"U88388146ab2ac9461ca30341d45bd06e","name":"小朱","roles":["teacher"],"admin":"owner","tc":"1","shift":"11:00-23:00","shiftH":"11:00-23:00","offWk":[],"sk":["dry","oil","foot","guasha","bagua"],"line":"https://lin.ee/FXIJoZg","ig":"https://www.instagram.com/thomaschu411/"},
+    {"uid":"U88388146ab2ac9461ca30341d45bd06e","name":"小朱","roles":[],"admin":"owner"},
     {"uid":"Ua747221d45e4789cfbf94c08bbbe52281","name":"江先生","roles":["guest"],"test":true},
     {"uid":"Ua747221d45e4789cfbf94c08bbbe52282","name":"江江","roles":["teacher"],"shift":"10:00-22:00","tc":"122","test":true},
     {"uid":"tc-2","name":"阿宏","roles":["teacher"],"tc":"2","shift":"19:30-23:00","shiftH":"11:00-23:00","offWk":[1],"sk":["dry","oil","guasha","bagua"],"line":"https://lin.ee/C5T7k0x","ig":"https://www.instagram.com/bignodad/"},
@@ -27,6 +27,7 @@
     {"uid":"tc-31","name":"伊康","roles":["teacher"],"tc":"31","shift":"","shiftH":"","offWk":[],"sk":["wax"],"nb":1,"line":"https://lin.ee/Y0PvPnt","ig":"https://www.instagram.com/kunch0715"},
     {"uid":"tc-32","name":"阿魯","roles":["teacher"],"tc":"32","shift":"19:00-22:00","shiftH":"09:00-23:00","offWk":[],"sk":["dry","oil"],"line":"https://lin.ee/SVjRJlO","ig":"https://www.facebook.com/share/1Gf55PLUVj/"},
     {"uid":"tc-6","name":"麥奇","roles":["teacher"],"tc":"6","shift":"","shiftH":"","offWk":[],"sk":["dry","oil"]},
-    {"uid":"tc-26","name":"彥太","roles":["teacher"],"tc":"26","shift":"","shiftH":"","offWk":[],"sk":["dry","oil"]}
+    {"uid":"tc-26","name":"彥太","roles":["teacher"],"tc":"26","shift":"","shiftH":"","offWk":[],"sk":["dry","oil"]},
+    {"uid":"tc-1","name":"小朱","roles":["teacher"],"tc":"1","shift":"11:00-23:00","shiftH":"11:00-23:00","offWk":[],"sk":["dry","oil","foot","guasha","bagua"],"line":"https://lin.ee/FXIJoZg","ig":"https://www.instagram.com/thomaschu411/"}
   ]
 }
