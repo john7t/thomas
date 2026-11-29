@@ -23,10 +23,10 @@
     {"uid":"tc-22","name":"理查","roles":["teacher"],"tc":"22","shift":"13:00-21:00","shiftH":"13:00-21:00","offWk":[],"sk":["dry","oil"],"line":"https://lin.ee/3j1hlx6","ig":"https://www.facebook.com/profile.php?id=61577699267217"},
     {"uid":"tc-23","name":"蓋瑞","roles":["teacher"],"tc":"23","shift":"09:00-23:00","shiftH":"09:00-23:00","offWk":[],"sk":["dry","oil"],"line":"https://lin.ee/nivKWqs","ig":"https://www.instagram.com/sambra5111/"},
     {"uid":"tc-24","name":"辛巴","roles":["teacher"],"tc":"24","shift":"09:00-12:00","shiftH":"09:00-23:00","offWk":[],"sk":["dry","oil","guasha","bagua"],"line":"https://lin.ee/L7LOvMW","ig":"https://www.instagram.com/zhenpeng_zhong"},
-    {"uid":"tc-28","name":"阿緯","roles":["teacher"],"tc":"28","shift":"09:00-22:00","shiftH":"09:00-22:00","offWk":[],"sk":["dry","oil"],"line":"https://lin.ee/HVUWtmU"},
-    {"uid":"tc-29","name":"巴德","roles":["teacher"],"tc":"29","shift":"","shiftH":"","offWk":[],"sk":["dry","oil","wax"],"nb":1,"line":"https://lin.ee/mNpkEVl","ig":"https://www.instagram.com/chrisdingdingyo"},
     {"uid":"tc-30","name":"瑞瑞","roles":["teacher"],"tc":"30","shift":"15:00-23:00","shiftH":"15:00-23:00","offWk":[],"sk":["dry","oil"],"line":"https://lin.ee/0D6PUor"},
     {"uid":"tc-31","name":"伊康","roles":["teacher"],"tc":"31","shift":"","shiftH":"","offWk":[],"sk":["wax"],"nb":1,"line":"https://lin.ee/Y0PvPnt","ig":"https://www.instagram.com/kunch0715"},
-    {"uid":"tc-32","name":"阿魯","roles":["teacher"],"tc":"32","shift":"19:00-22:00","shiftH":"09:00-23:00","offWk":[],"sk":["dry","oil"],"line":"https://lin.ee/SVjRJlO","ig":"https://www.facebook.com/share/1Gf55PLUVj/"}
+    {"uid":"tc-32","name":"阿魯","roles":["teacher"],"tc":"32","shift":"19:00-22:00","shiftH":"09:00-23:00","offWk":[],"sk":["dry","oil"],"line":"https://lin.ee/SVjRJlO","ig":"https://www.facebook.com/share/1Gf55PLUVj/"},
+    {"uid":"tc-6","name":"麥奇","roles":["teacher"],"tc":"6","shift":"","shiftH":"","offWk":[],"sk":["dry","oil"]},
+    {"uid":"tc-26","name":"彥太","roles":["teacher"],"tc":"26","shift":"","shiftH":"","offWk":[],"sk":["dry","oil"]}
   ]
 }
