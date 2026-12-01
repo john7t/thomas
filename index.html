@@ -56,6 +56,22 @@
     .spinner-ring {
       animation: spinSlow 1.1s linear infinite;
     }
+
+    /* 展開內容淡入動畫 */
+    @keyframes fadeInSlide {
+      from {
+        opacity: 0;
+        transform: translateY(-4px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-expand {
+      animation: fadeInSlide 0.28s ease-out forwards;
+    }
   </style>
 </head>
 <body class="min-h-screen py-5 px-4 sm:px-6 flex flex-col items-center">
@@ -101,14 +117,14 @@
           <!-- 表頭 -->
           <thead>
             <tr class="text-white text-xs sm:text-sm font-semibold">
-              <th class="w-[28%] py-3 px-1.5 bg-[#3A3834] text-left pl-3">項目</th>
+              <th class="w-[28%] py-3 px-1.5 bg-[#3A3834] text-left pl-3">紓壓與護理</th>
               <th class="w-[18%] py-3 px-1 bg-[#3A3834] border-l border-white/10">30分鐘</th>
               <th class="w-[18%] py-3 px-1 bg-[#556B53] border-l border-white/15">90分鐘</th>
               <th class="w-[18%] py-3 px-1 bg-[#556B53] border-l border-white/15">120分鐘</th>
               <th class="w-[18%] py-3 px-1 bg-[#556B53] border-l border-white/15">加時30分</th>
             </tr>
           </thead>
-          <!-- 表格內容 -->
+          <!-- 預設顯示前兩行：指壓、油壓 -->
           <tbody class="text-xs sm:text-sm divide-y divide-[#E6E0D6]">
             <!-- 指壓 -->
             <tr>
@@ -131,7 +147,10 @@
               <td class="py-3 px-1 font-semibold text-[#2C2A27] bg-[#EBF1EA] border-l border-[#DCE5DB]">2000</td>
               <td class="py-3 px-1 font-semibold text-[#556B53] bg-[#EBF1EA] border-l border-[#DCE5DB]">+500</td>
             </tr>
+          </tbody>
 
+          <!-- 展開後顯示的其餘項目 -->
+          <tbody id="extraRows" class="hidden text-xs sm:text-sm divide-y divide-[#E6E0D6] border-t border-[#E6E0D6]">
             <!-- 刮痧 (30分鐘) -->
             <tr>
               <td class="py-2.5 pl-3 pr-1 text-left bg-white">
@@ -207,8 +226,8 @@
         </table>
       </div>
 
-      <!-- 熱蠟 B 說明卡片 (淺米色資訊框) -->
-      <div class="mt-4 bg-[#F5F1EB] rounded-2xl p-3.5 border border-[#E6DFD5] text-left">
+      <!-- 熱蠟 B 說明卡片 (隨「更多」展開顯示) -->
+      <div id="extraNote" class="hidden mt-4 bg-[#F5F1EB] rounded-2xl p-3.5 border border-[#E6DFD5] text-left">
         <div class="text-xs font-bold text-[#6E675F] tracking-wide mb-1">
           熱蠟 B 說明
         </div>
@@ -219,6 +238,17 @@
           項目：胸部、腹部、乳頭、腋下、手指、前手臂、鼻毛、腳背、腳趾
         </p>
       </div>
+
+      <!-- 展開 / 收合按鈕 -->
+      <button
+        id="toggleTableBtn"
+        type="button"
+        onclick="togglePricingDetails()"
+        aria-expanded="false"
+        class="mt-3 w-full py-2.5 px-4 rounded-xl bg-[#FAF8F5] hover:bg-[#F0ECE4] active:scale-[0.99] border border-[#E2DDD4] text-[#556B53] font-semibold text-sm transition-all flex items-center justify-center"
+      >
+        更多 ▾
+      </button>
     </section>
 
     <!-- 3. 底部卡片：店家資訊 -->
@@ -258,6 +288,35 @@
     </footer>
 
   </main>
+
+  <script>
+    /**
+     * 切換價目表其餘項目與熱蠟 B 說明的顯示狀態
+     */
+    function togglePricingDetails() {
+      const extraRows = document.getElementById('extraRows');
+      const extraNote = document.getElementById('extraNote');
+      const toggleBtn = document.getElementById('toggleTableBtn');
+
+      const isHidden = extraRows.classList.contains('hidden');
+
+      if (isHidden) {
+        extraRows.classList.remove('hidden');
+        extraNote.classList.remove('hidden');
+        extraRows.classList.add('animate-expand');
+        extraNote.classList.add('animate-expand');
+        toggleBtn.textContent = '收合 ▴';
+        toggleBtn.setAttribute('aria-expanded', 'true');
+      } else {
+        extraRows.classList.add('hidden');
+        extraNote.classList.add('hidden');
+        extraRows.classList.remove('animate-expand');
+        extraNote.classList.remove('animate-expand');
+        toggleBtn.textContent = '更多 ▾';
+        toggleBtn.setAttribute('aria-expanded', 'false');
+      }
+    }
+  </script>
 
 </body>
 </html>
