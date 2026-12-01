@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THOMAS.鑫紓壓館 | 服務項目與價目表</title>
+  <!-- 載入 Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 載入 Noto Sans TC 字體 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* 全域字體與暖米色背景設定 */
+    body {
+      font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      background-color: #F4F0EA;
+      color: #2C2A27;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 動態載入點點動畫 (系統更新中) */
+    @keyframes pulseDot {
+      0%, 80%, 100% {
+        transform: scale(0.6);
+        opacity: 0.4;
+      }
+      40% {
+        transform: scale(1.1);
+        opacity: 1;
+      }
+    }
+
+    .loading-dot {
+      animation: pulseDot 1.4s infinite ease-in-out both;
+    }
+
+    .loading-dot:nth-child(1) {
+      animation-delay: -0.32s;
+    }
+
+    .loading-dot:nth-child(2) {
+      animation-delay: -0.16s;
+    }
+
+    .loading-dot:nth-child(3) {
+      animation-delay: 0s;
+    }
+
+    /* 旋轉外框動畫 */
+    @keyframes spinSlow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .spinner-ring {
+      animation: spinSlow 1.2s linear infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen py-5 px-4 sm:px-6 flex flex-col items-center">
+
+  <!-- 手機優先主容器 -->
+  <main class="w-full max-w-md space-y-5">
+
+    <!-- 1. 頂部系統更新中狀態橫幅 -->
+    <header class="bg-white/90 backdrop-blur-sm border border-[#E5DFD5] rounded-2xl p-4 shadow-sm flex flex-col items-center justify-center text-center">
+      <div class="flex items-center space-x-2">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#556B53] animate-pulse"></span>
+        <h1 class="text-base sm:text-lg font-bold tracking-wider text-[#3A4A38]">
+          系統更新中
+        </h1>
+      </div>
+      <!-- 動態 Loading 圖示與跳動圓點 -->
+      <div class="mt-2.5 flex items-center justify-center space-x-2" aria-label="載入中">
+        <div class="w-4 h-4 border-2 border-[#D8E2D7] border-t-[#556B53] rounded-full spinner-ring"></div>
+        <div class="flex space-x-1.5 items-center">
+          <span class="w-2 h-2 bg-[#556B53] rounded-full loading-dot"></span>
+          <span class="w-2 h-2 bg-[#556B53] rounded-full loading-dot"></span>
+          <span class="w-2 h-2 bg-[#556B53] rounded-full loading-dot"></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. 主卡片：服務項目 / 價目表 -->
+    <section class="bg-white rounded-3xl p-4 sm:p-5 shadow-sm border border-[#EAE4DA]">
+      <!-- 區塊標題 -->
+      <div class="flex items-center justify-between mb-3.5 px-1">
+        <h2 class="text-lg font-bold text-[#2C2A27] tracking-tight">
+          服務項目 / 價目表
+        </h2>
+        <span class="text-xs font-medium text-[#556B53] bg-[#EEF3ED] px-2.5 py-1 rounded-full">
+          THOMAS.鑫紓壓館
+        </span>
+      </div>
+
+      <!-- 5 欄式價目表容器 -->
+      <div class="overflow-hidden rounded-2xl border border-[#E2DDD4]">
+        <table class="w-full text-center border-collapse table-fixed">
+          <!-- 表頭 -->
+          <thead>
+            <tr class="text-white text-xs sm:text-sm font-semibold">
+              <th class="w-[28%] py-3 px-1.5 bg-[#3A3834] text-left pl-3">紓壓與護理</th>
+              <th class="w-[18%] py-3 px-1 bg-[#3A3834] border-l border-white/10">30分鐘</th>
+              <th class="w-[18%] py-3 px-1 bg-[#556B53] border-l border-white/15">90分鐘</th>
+              <th class="w-[18%] py-3 px-1 bg-[#556B53] border-l border-white/15">120分鐘</th>
+              <th class="w-[18%] py-3 px-1 bg-[#556B53] border-l border-white/15">加時30分</th>
+            </tr>
+          </thead>
+          <!-- 表格內容 -->
+          <tbody class="text-xs sm:text-sm divide-y divide-[#E6E0D6]">
+            <!-- 指壓 -->
+            <tr>
+              <td class="py-3 pl-3 pr-1 text-left font-semibold text-[#2C2A27] bg-white">
+                指壓
+              </td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#FAF8F5] border-l border-[#EAE4DA]">—</td>
+              <td class="py-3 px-1 font-semibold text-[#2C2A27] bg-[#EBF1EA] border-l border-[#DCE5DB]">1500</td>
+              <td class="py-3 px-1 font-semibold text-[#2C2A27] bg-[#EBF1EA] border-l border-[#DCE5DB]">2000</td>
+              <td class="py-3 px-1 font-semibold text-[#556B53] bg-[#EBF1EA] border-l border-[#DCE5DB]">+500</td>
+            </tr>
+
+            <!-- 油壓 -->
+            <tr>
+              <td class="py-3 pl-3 pr-1 text-left font-semibold text-[#2C2A27] bg-white">
+                油壓
+              </td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#FAF8F5] border-l border-[#EAE4DA]">—</td>
+              <td class="py-3 px-1 font-semibold text-[#2C2A27] bg-[#EBF1EA] border-l border-[#DCE5DB]">1500</td>
+              <td class="py-3 px-1 font-semibold text-[#2C2A27] bg-[#EBF1EA] border-l border-[#DCE5DB]">2000</td>
+              <td class="py-3 px-1 font-semibold text-[#556B53] bg-[#EBF1EA] border-l border-[#DCE5DB]">+500</td>
+            </tr>
+
+            <!-- 刮痧 -->
+            <tr>
+              <td class="py-3 pl-3 pr-1 text-left font-semibold text-[#2C2A27] bg-white">
+                刮痧
+              </td>
+              <td class="py-3 px-1 font-semibold text-[#2C2A27] bg-[#FAF8F5] border-l border-[#EAE4DA]">500</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+            </tr>
+
+            <!-- 拔罐 -->
+            <tr>
+              <td class="py-3 pl-3 pr-1 text-left font-semibold text-[#2C2A27] bg-white">
+                拔罐
+              </td>
+              <td class="py-3 px-1 font-semibold text-[#2C2A27] bg-[#FAF8F5] border-l border-[#EAE4DA]">500</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+            </tr>
+
+            <!-- 耳燭 -->
+            <tr>
+              <td class="py-3 pl-3 pr-1 text-left font-semibold text-[#2C2A27] bg-white">
+                耳燭
+              </td>
+              <td class="py-3 px-1 font-semibold text-[#2C2A27] bg-[#FAF8F5] border-l border-[#EAE4DA]">500</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-3 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+            </tr>
+
+            <!-- 熱蠟 A -->
+            <tr>
+              <td class="py-2.5 pl-3 pr-1 text-left bg-white">
+                <div class="font-semibold text-[#2C2A27]">熱蠟 A</div>
+                <div class="text-[11px] text-[#7A746B] leading-tight mt-0.5">(私密處前後)</div>
+              </td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#FAF8F5] border-l border-[#EAE4DA]">—</td>
+              <td class="py-2.5 px-1 font-semibold text-[#2C2A27] bg-[#EBF1EA] border-l border-[#DCE5DB]">1700</td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+            </tr>
+
+            <!-- 熱蠟 B -->
+            <tr>
+              <td class="py-2.5 pl-3 pr-1 text-left bg-white">
+                <div class="font-semibold text-[#2C2A27]">熱蠟 B</div>
+                <div class="text-[11px] text-[#7A746B] leading-tight mt-0.5">(單項)</div>
+              </td>
+              <td class="py-2.5 px-1 font-semibold text-[#2C2A27] bg-[#FAF8F5] border-l border-[#EAE4DA]">400 起</td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+            </tr>
+
+            <!-- 熱蠟 C -->
+            <tr>
+              <td class="py-2.5 pl-3 pr-1 text-left bg-white">
+                <div class="font-semibold text-[#2C2A27]">熱蠟 C</div>
+                <div class="text-[11px] text-[#7A746B] leading-tight mt-0.5">(全腿)</div>
+              </td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#FAF8F5] border-l border-[#EAE4DA]">—</td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+              <td class="py-2.5 px-1 font-semibold text-[#2C2A27] bg-[#EBF1EA] border-l border-[#DCE5DB]">1700</td>
+              <td class="py-2.5 px-1 text-[#A09A90] bg-[#EBF1EA] border-l border-[#DCE5DB]">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 熱蠟 B 說明卡片 (淺米色資訊框) -->
+      <div class="mt-4 bg-[#F5F1EB] rounded-2xl p-3.5 border border-[#E6DFD5] text-left">
+        <div class="text-xs font-bold text-[#6E675F] tracking-wide mb-1">
+          熱蠟 B 說明
+        </div>
+        <div class="text-sm font-bold text-[#2C2A27] mb-1">
+          單項 $400，每加 1 項多 $100
+        </div>
+        <p class="text-xs text-[#5E5850] leading-relaxed">
+          項目：胸部、腹部、乳頭、腋下、手指、前手臂、鼻毛、腳背、腳趾
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. 底部卡片：店家資訊 -->
+    <section class="bg-white rounded-3xl p-4 sm:p-5 shadow-sm border border-[#EAE4DA]">
+      <h2 class="text-base font-bold text-[#2C2A27] mb-3 px-1">
+        店家資訊
+      </h2>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3.5 bg-[#FAF8F5] rounded-2xl p-3.5 border border-[#EAE4DA]">
+        <div class="space-y-1.5 text-xs sm:text-sm text-[#3A3834]">
+          <div class="flex items-center space-x-2">
+            <span class="text-[#8B4A39]" aria-hidden="true">🕒</span>
+            <span><strong class="font-semibold">營業時間：</strong>每天 09:00~23:00</span>
+          </div>
+          <div class="flex items-start space-x-2">
+            <span class="text-[#8B4A39] mt-0.5" aria-hidden="true">📍</span>
+            <span><strong class="font-semibold">地址：</strong>台北市萬華區萬大路 11 號 2 樓</span>
+          </div>
+        </div>
+
+        <!-- 地圖導航按鈕 -->
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=台北市萬華區萬大路11號2樓"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center bg-[#556B53] hover:bg-[#465944] active:scale-95 transition-all text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-full shadow-sm shrink-0"
+        >
+          地圖導航
+        </a>
+      </div>
+    </section>
+
+    <!-- 頁尾備註 -->
+    <footer class="text-center pb-4">
+      <p class="text-xs text-[#7A746B]">
+        價格以現場公告為準。
+      </p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
